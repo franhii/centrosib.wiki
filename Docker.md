@@ -1,4 +1,3 @@
-# Docker
 ## Prerequisitos
 ### WSL 2
 1. Ejecutar en Powershell el comando
